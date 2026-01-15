@@ -1,0 +1,12 @@
+pwd - my location
+mkdir folderName - make/create directory (folder)
+touch filename.extension - (create file)
+ls- list the directories present
+
+rm filename.extension (remove a file)
+rmdir folderName (remove an empty folder)
+rm -rf folderName (remove any folder {empty or not} with all the files inside it)
+
+Navigation commands
+cd NAMEofFOLDER  (provided the folder is present directly inside the present folder)
+cd .. (navigate a folder out)
